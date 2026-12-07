@@ -1,0 +1,47 @@
+table{
+width: 500px;
+height: 400px;
+}
+.col{
+    padding: 10px;
+}
+#o1{
+  padding: 5px;
+}
+#o2{
+  padding: 5px;
+}
+#o3{
+  padding: 5px;
+}
+#o4{
+  padding: 5px;
+}
+#o5{
+  padding: 5px;
+}
+
+#t1{
+  padding: 5px;
+}
+#t2{
+  padding: 5px;
+}
+#t3{
+  padding: 5px;
+}
+#t4{
+  padding: 5px;
+}
+#t5{
+  padding: 5px;
+}
+
+.summary { max-width: 1050px; margin: 6px auto; font-weight: bold; font-size: 12px; }
+  .box {
+    border: 2px solid #000;
+    display: inline-block;
+    min-width: 90px;
+    min-height: 16px;
+    padding: 6px 12px;
+  }

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <table class="tab" id="table" border="1px solid black">
+        <tr>
+            <th colspan="8">Name: Muhammad Ahmed </th>
+        </tr>
+        <tr>
+            <th class="col" colspan="2">S.No</th>
+            <th class="col" colspan="2" class="total">Subjects</th>
+            <th colspan="3" id="total">Obtained Marks</th>
+            <th colspan="3">Total Marks</th>
+        </tr>
+        <tr>
+            <td class="col" colspan="2">1</td>
+            <td class="col" colspan="2">English</td>
+            <td colspan="3" id="o1"></td>
+            <td colspan="3" id="t1">100</td>
+        </tr>
+        <tr>
+            <td class="col" colspan="2">2</td>
+            <td class="col" colspan="2">Urdu</td>
+            <td colspan="3" id="o2"></td>
+            <td colspan="3" id="t2">100</td>
+        </tr>
+        <tr>
+            <td class="col" colspan="2">3</td>
+            <td class="col" colspan="2">Islamiyat</td>
+            <td colspan="3" id="o3"></td>
+            <td colspan="3" id="t3">50</td>
+        </tr>
+        <tr>
+            <td class="col" colspan="2">4</td>
+            <td class="col" colspan="2">Biology</td>
+            <td colspan="3" id="o4"></td>
+            <td colspan="3" id="t4">100</td>
+        </tr>
+        <tr>
+            <td class="col" colspan="2">5</td>
+            <td class="col" colspan="2">Computer</td>
+            <td colspan="3" id="o5"></td>
+            <td colspan="3" id="t5">100</td>
+        </tr>
+    </table>
+
+    <div class="summary">
+        Percentage: <span class="box" id="t-marks"></span>
+        Grade: <span id="grade" class="box"></span>
+    </div>
+    <script src="app.js"></script>
+</body>
+
+</html>
